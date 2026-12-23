@@ -53,10 +53,10 @@ Styled with a distinct **Regulatory & Drug Safety** color palette (`faers_theme.
 - **Emerald Sage (`#0F766E`)** — Hospitalization KPI & below-threshold signals
 
 ---
+## Author
+**Sharvari Tijare** — B.Pharm Graduate | Aspiring Clinical Data Analyst  
+*Skills:* Python (Pandas) · SQL (PostgreSQL) · Power BI (DAX) · Advanced Excel  
+*Connect:* [LinkedIn](https://www.linkedin.com/) | [GitHub](https://github.com/)
 
-## How to Run Locally
-1. Run `python scripts/clean_faers_data.py` to generate `faers_postgres_ready.csv`.
-2. Execute `scripts/faers_queries.sql` in PostgreSQL to create `faers_reports`, build indexes, and export `prr_signals.csv`.
-3. Open `dashboard/faers_pharmacovigilance.pbix` in Power BI Desktop and update the data source path if prompted.
 
 
