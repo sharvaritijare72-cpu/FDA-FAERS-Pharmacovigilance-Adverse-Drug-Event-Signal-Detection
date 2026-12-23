@@ -58,3 +58,18 @@ Styled with a distinct **Regulatory & Drug Safety** color palette (`faers_theme.
 1. Run `python scripts/clean_faers_data.py` to generate `faers_postgres_ready.csv`.
 2. Execute `scripts/faers_queries.sql` in PostgreSQL to create `faers_reports`, build indexes, and export `prr_signals.csv`.
 3. Open `dashboard/faers_pharmacovigilance.pbix` in Power BI Desktop and update the data source path if prompted.
+
+fda-faers-pharmacovigilance-dashboard/
+├── README.md
+├── assets/
+│   ├── page1_safety_overview.png
+│   └── page2_signal_detection.png
+├── data/
+│   ├── faers_postgres_ready.csv      # Cleaned dataset (26,462 rows)
+│   └── prr_signals.csv               # Exported PRR signal detection results
+├── scripts/
+│   ├── clean_faers_data.py           # Python preprocessing & standardization
+│   └── faers_queries.sql             # PostgreSQL schema, indexes & PRR query
+└── dashboard/
+    ├── faers_pharmacovigilance.pbix
+    └── faers_theme.json              # Custom Regulatory & Drug Safety palette
